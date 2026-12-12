@@ -1,8 +1,8 @@
 ## Olá, eu sou o Igor Zanette
 
-Desenvolvedor de software, graduando em Ciência da Computação pela Universidade de Passo Fundo (UPF).
+Sou uma pessoa extremamente responsável, organizada e comprometida com a excelência em tudo o que faço. Com formação técnica e sólida experiência na área agropecuária, desenvolvi um perfil profissional focado em resultados, relacionamento e consistência, o que me levou a atuar hoje na Carteira Agro de uma instituição financeira cooperativa, onde coloco essas competências em prática diariamente.
 
-Gosto de construir sistemas bem testados e fáceis de manter. Tenho mais experiência com backend em Python, programação de sistemas em C/C++ (concorrência, estruturas de dados, sistemas operacionais) e análise de dados. No TCC, desenvolvi um sistema especialista para a área agronômica, da modelagem do conhecimento à validação e aos testes com usuários.
+Atualmente, estou expandindo minha formação acadêmica com uma graduação em Ciência da Computação, buscando agregar conhecimentos da área de tecnologia à minha atuação profissional. Acredito que unir as áreas do agro, finanças e tecnologia é uma forma estratégica de gerar valor, eficiência e inovação em qualquer setor.
 
 <p>
   <a href="https://www.linkedin.com/in/igor-zanette-2a8417347/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
