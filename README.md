@@ -1,4 +1,4 @@
-## Olá, eu sou o Igor Zanette
+## Sobre
 
 Desenvolvedor de software, graduado em Ciência da Computação pela Universidade de Passo Fundo (UPF).
 
