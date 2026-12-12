@@ -1,7 +1,7 @@
 <h1 align="center">Igor Zanette</h1>
 
 <p align="center">
-  Bacharelando em Ciência da Computação na Universidade de Passo Fundo (UPF) · formatura em 2026<br>
+  Bacharelando em Ciência da Computação na Universidade de Passo Fundo (UPF)<br>
   Desenvolvimento full stack, sistemas e dados
 </p>
 
