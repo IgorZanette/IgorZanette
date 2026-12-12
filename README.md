@@ -1,6 +1,6 @@
 ## Olá, eu sou o Igor Zanette
 
-Desenvolvedor de software, graduado Ciência da Computação pela Universidade de Passo Fundo (UPF).
+Desenvolvedor de software, graduado em Ciência da Computação pela Universidade de Passo Fundo (UPF).
 
 Gosto de construir sistemas bem testados e fáceis de manter. Tenho mais experiência com backend em Python, programação de sistemas em C/C++ (concorrência, estruturas de dados, sistemas operacionais) e análise de dados. No TCC, desenvolvi um sistema especialista para a área agronômica, da modelagem do conhecimento à validação e aos testes com usuários.
 
