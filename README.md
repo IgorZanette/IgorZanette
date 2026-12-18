@@ -31,29 +31,19 @@ Foco em sistemas bem testados e fáceis de manter, com mais experiência em back
 
 ### Projetos em destaque
 
-**[SIRAS — Sistema de Interpretação e Recomendação Agronômica de Solo](https://github.com/IgorZanette/SIRAS)** · Trabalho de Conclusão de Curso
-- Sistema especialista que interpreta laudos de análise de solo e recomenda calagem e adubação segundo o Manual de Calagem e Adubação para RS e SC.
-- Motor de inferência por regras (SE-ENTÃO), base de conhecimento validada por schema e rastreabilidade: cada valor do laudo mostra a regra e a tabela que o geraram.
-- 5.391 testes automatizados. As recomendações concordaram em 100% dos casos de referência (25/25), e a aptidão de culturas foi conforme em 88/88 casos.
-- `Python` `Flask` `JavaScript` `HTML/CSS`
+**[SIRAS](https://github.com/IgorZanette/SIRAS)** · TCC  
+Sistema especialista que interpreta análises de solo e recomenda calagem e adubação segundo o Manual da CQFS-RS/SC, mostrando a regra e a tabela por trás de cada valor.  
+`Python` `Flask` `JavaScript`
 
-**[Masala-Chai — Sincronização com threads e semáforos](https://github.com/IgorZanette/Masala-Chai)**
-- Variação do problema dos fumantes: coordenação de threads sem espera ativa e sem condições de corrida.
-- 16 testes de comportamento, verificação com ThreadSanitizer e CI no GitHub Actions (gcc e clang).
-- Revisado depois da entrega para corrigir os problemas apontados na avaliação, com comparação de desempenho entre as duas versões.
-- `C` `pthreads` `Make` `GitHub Actions`
-
-**[Huffman-Tree — Compressão de texto](https://github.com/IgorZanette/Huffman-Tree)**
-- Compressor sem perdas: frequências, fila de prioridade, geração dos códigos e escrita em bits.
-- Suporte a UTF-8, cerca de 43% de redução no tamanho dos arquivos e visualização da árvore em Graphviz.
-- `C++17` `Graphviz`
-
-**[Hurricane Visualizations — Análise de dados da NOAA](https://github.com/IgorZanette/Hurricane_Visualizations)**
-- Pipeline de pré-processamento e visualizações interativas de 170 anos de furacões do Atlântico Norte (83 mil registros).
-- Mapas com linha do tempo, heatmaps e gráficos estatísticos. Projeto em dupla.
-- `Python` `pandas` `Plotly` `Leaflet`
+**[Stack-Arena](https://github.com/IgorZanette/Stack-Arena)** · em desenvolvimento  
+Benchmark aberto e reproduzível de sete stacks (Go, Rust, Zig, Java, Node.js, Bun e Python) implementando a mesma API, com as mesmas regras e recursos.  
+`Go` `Rust` `PostgreSQL` `k6` `Prometheus`
 
 ### Outros projetos
+
+- **[Masala-Chai](https://github.com/IgorZanette/Masala-Chai)**: sincronização de threads com semáforos (problema dos fumantes), com ThreadSanitizer e CI. `C` `pthreads`
+- **[Huffman-Tree](https://github.com/IgorZanette/Huffman-Tree)**: compressor de texto sem perdas com suporte a UTF-8. `C++17`
+- **[Hurricane Visualizations](https://github.com/IgorZanette/Hurricane_Visualizations)**: visualizações interativas de 170 anos de furacões do Atlântico Norte. Em dupla. `Python` `Plotly`
 
 - **[Simulador de Alocação de Arquivos](https://github.com/IgorZanette/Simulador-Alocacao-Arquivos)**: simulador visual de alocação contígua, encadeada e indexada. `Python` `Tkinter`
 - **[API Gateway com microsserviços](https://github.com/IgorZanette/multiapi-gateway-demo)**: gateway em Rust que roteia requisições para serviços em Go, Node e Python com PostgreSQL. Em equipe. `Docker`
